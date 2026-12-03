@@ -3,7 +3,6 @@ import { FAQS, GALLERY, IMG, STEPS, WHY, wa } from '../data.jsx';
 import { CountUp, Ic, ModalLink, useUI } from '../ui.jsx';
 import LeadForm from './LeadForm.jsx';
 
-const LH = 'https://livinghomez.com';
 const WA_LINK = 'https://wa.me/919535771316?text=Hi%2C%20I%27m%20interested%20in%20Sattva%20Aaranya.';
 
 const GAL_FILTERS = [['all', 'All'], ['ext', 'Exteriors'], ['int', 'Interiors'], ['site', 'Site Progress']];
@@ -146,7 +145,7 @@ export function Faq() {
 
 export function Disclaimer() {
   return (
-    <section className="disclaimer" aria-label="Disclaimer">
+    <section className="disclaimer" id="disclaimer" aria-label="Disclaimer">
       <div className="container">
         <p><strong>Disclaimer:</strong> Living Homez (PJR Ventures LLP) is a RERA-registered real estate agent (PRM/KA/RERA/1251/309/AG/260916/007852) and not the developer of this project. Project information, images, floor plans and amenities are sourced from the developer’s published material and are indicative. Renders are artistic impressions. Prices, areas, specifications and timelines are subject to change. Please verify all details with the developer and the official RERA records before purchase.</p>
       </div>
@@ -167,13 +166,13 @@ export function Footer() {
         <div>
           <h4>Quick Links</h4>
           <ul>
-            <li><a href={`${LH}/`}>Home</a></li>
-            <li><a href={`${LH}/projects/`}>Projects</a></li>
-            <li><a href={`${LH}/about/`}>About</a></li>
-            <li><a href={`${LH}/faq/`}>FAQ</a></li>
-            <li><a href={`${LH}/contact/`}>Contact</a></li>
-            <li><a href={`${LH}/calculate-emi/`}>EMI Calculator</a></li>
-            <li><a href={`${LH}/home-loan-eligibility-calculator/`}>Eligibility Calculator</a></li>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#overview">Projects</a></li>
+            <li><a href="#why">About</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#enquire">Contact</a></li>
+            <li><ModalLink intent="EMI Calculation">EMI Calculator</ModalLink></li>
+            <li><ModalLink intent="Home Loan Eligibility">Eligibility Calculator</ModalLink></li>
           </ul>
         </div>
         <div>
@@ -191,7 +190,7 @@ export function Footer() {
       <div className="footer__bottom">
         <div className="container footer__bottom-inner">
           <p>© 2026 Living Homez – PJR Ventures LLP. All rights reserved.</p>
-          <p><a href={`${LH}/privacy-policy`}>Privacy Policy</a><a href={`${LH}/terms-conditions`}>Terms &amp; Conditions</a><span>Designed by Raei Technologies</span></p>
+          <p><a href="#disclaimer">Privacy Policy</a><a href="#disclaimer">Terms &amp; Conditions</a><span>Designed by Raei Technologies</span></p>
         </div>
       </div>
     </footer>

@@ -3,7 +3,6 @@ import { IMG } from '../data.jsx';
 import { CountUp, Ic, ModalLink, useUI } from '../ui.jsx';
 import LeadForm from './LeadForm.jsx';
 
-const LH = 'https://livinghomez.com';
 
 export function Header() {
   const [stuck, setStuck] = useState(false);
@@ -46,23 +45,23 @@ export function Header() {
 
       <header className={`site-header${stuck ? ' is-stuck' : ''}`} id="siteHeader">
         <div className="container site-header__inner">
-          <a href={`${LH}/`} className="brand" aria-label="Living Homez home">
+          <a href="#top" className="brand" aria-label="Living Homez home">
             <img src={`${IMG}lh-logo.png`} alt="Living Homez" width="190" height="62" />
           </a>
           <nav className="main-nav" id="mainNav" aria-label="Primary">
             <ul>
-              <li><a href={`${LH}/`} onClick={close}>Home</a></li>
-              <li><a href={`${LH}/projects/`} className="is-current" onClick={close}>Projects</a></li>
-              <li><a href={`${LH}/about/`} onClick={close}>About</a></li>
-              <li><a href={`${LH}/faq/`} onClick={close}>FAQ</a></li>
-              <li><a href={`${LH}/contact/`} onClick={close}>Contact</a></li>
+              <li><a href="#top" onClick={close}>Home</a></li>
+              <li><a href="#overview" className="is-current" onClick={close}>Projects</a></li>
+              <li><a href="#why" onClick={close}>About</a></li>
+              <li><a href="#faq" onClick={close}>FAQ</a></li>
+              <li><a href="#enquire" onClick={close}>Contact</a></li>
               <li className={`has-sub${subOpen ? ' is-open' : ''}`}>
                 <button type="button" className="sub-toggle" aria-expanded={subOpen} onClick={() => setSubOpen((o) => !o)}>
                   Calculator <Ic n="chevron" className="ic--sm" />
                 </button>
                 <ul className="sub-menu">
-                  <li><a href={`${LH}/calculate-emi/`}>Calculate EMI</a></li>
-                  <li><a href={`${LH}/home-loan-eligibility-calculator/`}>Home Loan Eligibility Calculator</a></li>
+                  <li><ModalLink intent="EMI Calculation">Calculate EMI</ModalLink></li>
+                  <li><ModalLink intent="Home Loan Eligibility">Home Loan Eligibility Calculator</ModalLink></li>
                 </ul>
               </li>
               <li className="menu-button"><ModalLink intent="General enquiry">Enquire Now</ModalLink></li>
@@ -94,7 +93,7 @@ export function Hero() {
       <div className="container hero__grid">
         <div className="hero__copy">
           <nav className="crumbs" aria-label="Breadcrumb">
-            <a href={`${LH}/`}>Home</a><span>/</span><a href={`${LH}/projects/`}>Projects</a><span>/</span><span aria-current="page">Sattva Aaranya</span>
+            <a href="#top">Home</a><span>/</span><a href="#overview">Projects</a><span>/</span><span aria-current="page">Sattva Aaranya</span>
           </nav>
           <div className="hero__tags">
             <span className="tag tag--gold">Newly Launched</span>
