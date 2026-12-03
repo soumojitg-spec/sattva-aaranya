@@ -130,3 +130,10 @@ export const FAQS = [
   ['What amenities does the project offer?', 'Highlights include a 35-metre infinity pool at P3 level, family and children’s pools, amphitheatre, dome, bar lounge, summer lounge, tree deck, party lawn, indoor games, badminton court, yoga, outdoor gym, kids’ play areas and a temple. The master plan lists 47 landscape and leisure features in all.'],
   ['How can I book a site visit?', 'Fill in the form on this page, call +91 95357 71316 or WhatsApp us. A Living Homez advisor will confirm a slot and meet you at the Aaranya site office.'],
 ];
+
+/*
+ * Verified buyer reviews for landing page 2. Leave empty until the client
+ * supplies real ones; the page then shows the Living Homez rating instead.
+ * Shape: { name: 'R. Kumar', meta: 'Bought a 3 BHK, 2026', text: '...' }
+ */
+export const TESTIMONIALS_V2 = [];

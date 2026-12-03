@@ -813,3 +813,25 @@ address { font-style: normal; }
 .essence blockquote p, .hero__dev, .footer__tagline { font-weight: 500; }
 .plan-stage__areas dd small, .fact--rera dd { font-size-adjust: none; }
 
+
+/* ---------- Landing-page version switch (1 / 2) ---------- */
+.menu-switch { margin-left: 8px; }
+.vswitch { position: relative; display: flex; align-items: center; gap: 10px; }
+.vswitch__label { display: none; }
+.vswitch__btn { display: inline-flex; align-items: center; gap: 4px; height: 44px; min-width: 50px; padding: 0 10px 0 14px; border: 1px solid var(--line); border-radius: var(--r-sm); background: var(--white); font: 600 14px/1 var(--ff-body); color: var(--navy); transition: border-color .2s, color .2s; }
+.vswitch__btn svg { width: 13px; height: 13px; transition: transform .2s var(--ease); }
+.vswitch__btn:hover, .vswitch.is-open .vswitch__btn { border-color: var(--gold); color: var(--gold-d); }
+.vswitch.is-open .vswitch__btn svg { transform: rotate(180deg); }
+.vswitch__menu { position: absolute; top: calc(100% + 8px); right: 0; z-index: 5; min-width: 96px; margin: 0; padding: 6px; list-style: none; background: var(--white); border: 1px solid var(--line); border-radius: var(--r-sm); box-shadow: var(--shadow); opacity: 0; visibility: hidden; transform: translateY(4px); transition: opacity .18s, transform .18s, visibility .18s; }
+.vswitch.is-open .vswitch__menu { opacity: 1; visibility: visible; transform: none; }
+.main-nav .vswitch__menu a { display: flex; justify-content: center; padding: 9px 12px; border-radius: 4px; font-size: 14px; font-weight: 600; color: var(--navy); }
+.main-nav .vswitch__menu a:hover { background: var(--cream); color: var(--gold-d); }
+.main-nav .vswitch__menu a.is-current { background: var(--navy); color: var(--white); }
+@media (max-width: 1024px) {
+  .menu-switch { margin: 14px 0 0; border: 0 !important; }
+  .vswitch { justify-content: space-between; }
+  .vswitch__label { display: block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .vswitch__btn { display: none; }
+  .vswitch__menu { position: static; display: flex; gap: 6px; padding: 0; border: 0; box-shadow: none; opacity: 1; visibility: visible; transform: none; background: none; }
+  .main-nav .vswitch__menu a { width: 48px; padding: 10px 0; border: 1px solid var(--line); }
+}

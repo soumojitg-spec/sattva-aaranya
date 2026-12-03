@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { IMG } from '../data.jsx';
 import { CountUp, Ic, ModalLink, useUI } from '../ui.jsx';
 import LeadForm from './LeadForm.jsx';
+import VariantSwitch from '../VariantSwitch.jsx';
 
 
 export function Header() {
@@ -65,6 +66,7 @@ export function Header() {
                 </ul>
               </li>
               <li className="menu-button"><ModalLink intent="General enquiry">Enquire Now</ModalLink></li>
+              <li className="menu-switch"><VariantSwitch current={1} /></li>
             </ul>
           </nav>
           <button
